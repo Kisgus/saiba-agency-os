@@ -10,6 +10,15 @@ private implementation lives in SAIBASPACE repositories.
 
 > Humans decide. Agents execute. The company remembers.
 
+## What This Proves
+
+- Customer work can be routed through decision cards instead of noisy Slack
+  status updates.
+- Agents can receive scoped work packets instead of vague prompts.
+- Human gates can stay visible without slowing every internal task.
+- Memory can be useful before a separate knowledge graph exists.
+- Public artifacts can show the system without exposing private client work.
+
 ## Why This Exists
 
 AI consultancies can now build faster than their backoffice can coordinate.
@@ -90,6 +99,14 @@ The first visible demo:
 4. the agent drafts from meeting context and confirmed memory,
 5. Peter gets a privacy/delivery review card when assets are involved,
 6. the team confirms a reusable learning.
+
+## Inspect The Artifacts
+
+- [Hermes card example](examples/hermes-card.discovery-call.md)
+- [Bilag 1 work packet](examples/agent-work-packet.bilag-1.md)
+- [Execution receipt example](examples/execution-receipt.md)
+- [Safety model](docs/safety-model.md)
+- [Three-minute demo script](docs/demo-script.md)
 
 ## Related Public Specs
 
